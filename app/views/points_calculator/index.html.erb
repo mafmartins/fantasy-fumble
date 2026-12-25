@@ -1,9 +1,9 @@
-<div class="row">
-  <div class="col-md-6">
-    <div class="card">
-      <h5 class="card-header">Roster Selector</h5>
-      <div class="card-body">
-        <form id="roster-selector" method="post" data-controller="roster-selector">
+<form id="roster-selector" method="post" data-controller="roster-selector">
+  <div class="row">
+    <div class="col-md-6">
+      <div class="card">
+        <h5 class="card-header">Roster Selector</h5>
+        <div class="card-body">
           <% (1..7).each do |i| %>
             <div class="row">
               <label for="team-select-<%= i %>" class="form-label">Athlete <%= i %></label>
@@ -31,31 +31,31 @@
             </div>
           <% end %>
           <button type="submit" class="btn btn-primary">Submit</button>
-        </form>
-      </div>
-    </div>
-  </div>
-  <div class="col-md-6">
-    <div class="card">
-      <h5 class="card-header">Settings</h5>
-      <div class="card-body">
-        <div class="mb-3">
-          <label class="form-label">Season</label>
-          <select class="form-control" name="season" id="season-select" data-controller="season-selector">
-            <% @seasons.each do |season|%>
-              <option value="<%= season %>"><%= season %></option>
-            <% end %>
-          </select>
-        </div>
-        <div class="mb-3">
-          <label class="form-label">Weeks</label>
-          <select class="form-control" name="week" id="week-select" data-controller="week-selector">
-            <% @weeks.each do |week|%>
-              <option value="<%= week %>"><%= week %></option>
-            <% end %>
-          </select>
         </div>
       </div>
     </div>
+    <div class="col-md-6">
+      <div class="card">
+        <h5 class="card-header">Settings</h5>
+        <div class="card-body">
+          <div class="mb-3">
+            <label class="form-label">Season</label>
+            <select class="form-control" name="season" id="season-select" data-controller="season-selector">
+              <% @seasons.each do |season|%>
+                <option value="<%= season %>"><%= season %></option>
+              <% end %>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Weeks</label>
+            <select class="form-control" name="week" id="week-select" data-controller="week-selector">
+              <% @weeks.each do |week|%>
+                <option value="<%= week %>"><%= week %></option>
+              <% end %>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
-</div>
+</form>
